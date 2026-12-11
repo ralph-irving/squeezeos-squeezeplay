@@ -24,16 +24,14 @@ end
 
 
 function defaultSettings(meta)
-	return {
-		[ "sendLog" ] = false,
-	}
+	return {}
 end
 
 
 function registerApplet(meta)
 	meta:registerService("crashLog")
 
-	meta.prompt = false
+	meta.prompt = true
 end
 
 
